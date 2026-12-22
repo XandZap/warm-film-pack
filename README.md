@@ -1,10 +1,29 @@
-# Warm Film Pack
+# Warm Film Pack — Landing Page
 
-10 Lightroom Presets - landing page test.
+Mobile-first landing page for **Warm Film Pack - 10 Lightroom Presets** (`$19` launch price, `$25` regular price).
 
-- Launch price: $19, then $25
-- Style: Clean Analog Film / Warm Film
-- Format: 10x XMP + 10x DNG (mobile free app), RAW and JPEG
-- Free sample: 3 presets in presets/
+## Structure
 
-See PROJECT-HANDOFF.md for the full brief and TESTE-7-DIAS.md for the 7-day validation plan.
+- `index.html` — Self-contained landing page with inline CSS and JS
+- `assets/` — Landscape and still-life example photos used in the interactive before/after comparison and sample cards (no real faces)
+- `presets/` — Directory where your real sample zip archive should be placed
+
+## Placeholders to Replace Before Launch
+
+1. **Free sample archive (`.zip`)**
+   - The three sample download buttons (`01-Warm-Film`, `02-Portra-Soft`, `03-Golden-Hour`) are wired to:
+     `presets/warm-film-sample-3-presets.zip`
+   - Because the actual `.xmp` and `.dng` preset files were not in this workspace, that zip file is **not included**. Upload your real zip to `warm-film-pack/presets/warm-film-sample-3-presets.zip` to enable downloads.
+
+2. **Gumroad checkout link**
+   - The `$19` purchase button (`#gumroad-buy-btn`) in `index.html` currently uses a placeholder URL:
+     `https://YOUR-USERNAME.gumroad.com/l/warm-film-pack`
+   - Replace it with your live Gumroad product URL before publishing.
+
+## Local Preview
+
+```bash
+python3 -m http.server 8080 --directory /home/antigravity/warm-film-pack
+```
+
+Then open `http://localhost:8080`.
